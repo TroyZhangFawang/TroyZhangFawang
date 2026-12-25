@@ -18,19 +18,22 @@ My work combines reinforcement learning, optimal control, vehicle dynamics, and 
 - Eco-driving and predictive cruise control
 - Off-road trajectory planning and tracking control
 - Vehicle dynamics and motion control
+## Education and academic experience
 
+- **Tsinghua University**, School of Vehicle and Mobility — Postdoctoral · 2026.07–2028.07
+- **Beijing Institute of Technology**, School of Mechanical Engineering — Ph.D. · 2022.09–2026.06
+
+## Honors and awards
+
+- **2026** · Outstanding Graduate of Beijing; Outstanding Graduate of Beijing Institute of Technology
+- **2025** · China Association for Science and Technology Young Talent Support Project (Doctoral Student Program)
 ## Selected projects
 
-- Intelligent vehicle eco-driving and predictive cruise control
-- Reinforcement-learning-based autonomous driving decision making
-- Off-road distributed-drive electric vehicle trajectory tracking
-- Terrain-adaptive speed planning for off-road vehicles
-- Off-road path planning and risk assessment
-- 3D Gaussian Splatting reconstruction and vehicle-aware video rendering
+1. 多模态智能系统大模型开发项目，骨干人员，国家汽车人工智能中试基地项目·  2026年07月-至今
+2. 基于强化学习和闭环仿真的自动驾驶大模型的关键技术研究和应用，骨干人员清华-上汽合作项目· 2026年07月-至今
+3. 可变自由度重载车辆多轮协同主动控制，骨干人员，国家自然科学基金重大项目·  2023年07月-2026年06月
 
 ## Selected achievements
-
-**9 published papers · 5 granted invention patents · 1 translated book · 3 best paper/presentation awards**
 
 ### Journal papers
 
