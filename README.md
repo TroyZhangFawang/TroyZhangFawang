@@ -1,8 +1,8 @@
 # Fawang Zhang(张发旺)
 
-<p align="center"><strong>智能网联车辆 · 强化学习 · 模型预测控制 · 越野车辆控制</strong></p>
+<p align="center"><strong>智能网联车辆 · 强化学习 · 模型预测控制 · 越野车辆规划与控制</strong></p>
 
-<p align="center"><a href="https://www.researchgate.net/profile/Fawang-Zhang-4">ResearchGate</a> · Beijing Institute of Technology</p>
+<p align="center"><a href="https://www.researchgate.net/profile/Fawang-Zhang-4">ResearchGate</a> · Tsinghua University</p>
 
 ## About
 
@@ -28,22 +28,45 @@ My work combines reinforcement learning, optimal control, vehicle dynamics, and 
 - Off-road path planning and risk assessment
 - 3D Gaussian Splatting reconstruction and vehicle-aware video rendering
 
-## Publications
+## Selected achievements
 
-The publication list below is compiled from my [ResearchGate profile](https://www.researchgate.net/profile/Fawang-Zhang-4).
+**9 published papers · 5 granted invention patents · 1 translated book · 3 best paper/presentation awards**
 
-1. **Off-road distributed-drive electric vehicle trajectory tracking control with constrained Transformer MPC** (2025)
-2. **TransMPC: Transformer-based Explicit MPC with Variable Prediction Horizon** (2025, preprint)
-3. **Tractor Semi-Trailer Off-Tracking and Stability Approximate Bi-Level Policy Optimization** (2025)
-4. **Inverse Model Predictive Control: Learning Optimal Control Cost Functions for MPC** (2024)
-5. **Terrain-Adaptive Hierarchical Speed Planning Method for Off-Road Environments** (2024)
-6. **Risk Assessment on Off-road Environment from the Driver's Perspective** (2024)
-7. **Co-optimization of Power Allocation and Speed Trajectory for Autonomous HEVs in Off-Road Scenarios Considering Vehicle Dynamics** (2024)
-8. **Encoding Distributional Soft Actor-Critic for Autonomous Driving in Multi-Lane Scenarios** (2024)
-9. **Fuel-efficient predictive cruise control using the explicit MPC method for commercial vehicles** (2024)
-10. **Multi-Style Distributional Soft Actor-Critic: Learning a Unified Policy for Diverse Control Behaviors** (2024)
-11. **Personalized Off-Road Path Planning Based on Internal and External Characteristics for Obstacle Avoidance** (2024)
-12. **A Multi-Source Potential Field for Off-Road Path Planning** (2023)
-13. **Integrated eco-driving automation of intelligent vehicles in multi-lane scenario via model-accelerated reinforcement learning** (2022)
-14. **Fuel Efficient Predictive Cruise Control for Commercial Vehicles with Load Variation** (2022)
-15. **Applications of Distributional Soft Actor-Critic in Real-world Autonomous Driving** (2022)
+### Journal papers
+
+1. **Zhang F**, Duan J, Xu H, Chen H, Liu H, Nie S, Li S E. Inverse model predictive control: Learning optimal control cost functions for MPC[J]. *IEEE Transactions on Industrial Informatics*, 2024, 20(12): 13644-13655. (SCI一区, IF=11.7)
+2. **Zhang F**, Duan J, Liu H, Cao X, Nie S, Guo C, Xie Y, Ma J, Wang S. Tractor semi-trailer off-tracking and stability approximate bi-level policy optimization[J]. *IEEE Transactions on Automation Science and Engineering*, 2025, 22: 20055-20067. (SCI二区, IF=6.4)
+3. **Zhang F**, Liu H, Zhang Y, Nie S, Liu R, Gao J. Hybrid dynamics modeling and terrain-induced disturbance rejection for off-road vehicle trajectory tracking control[J]. *IEEE Transactions on Vehicular Technology*. (SCI二区TOP, IF=5.45, online)
+4. **Zhang F**, Wu S, Zhang Y, Liu H, Nie S, Duan J, Liu R, Xiang C. Off-road distributed-drive electric vehicle trajectory tracking control with constrained Transformer MPC[J]. *Control Engineering Practice*, 2025, 165: 106608. (SCI二区, IF=4.6)
+5. **Zhang F**, Duan J, Yin Y, Jiao C, Xie G, Zhang C, Li S E, Xin Z. Fuel-efficient predictive cruise control using the explicit MPC method for commercial vehicles[J]. *International Journal of Vehicle Design*, 2024, 96(1): 22-41. (SCI四区, IF=0.6)
+6. **张发旺**, 刘辉, 聂士达, 陈宏志. 自动驾驶越野车辆强化学习多模态轨迹规划研究[J]. *机械工程学报*, 2026.
+7. **张发旺**, 陈良发, 段京良, 等. 多轴轮式铰接特种车辆双策略轨迹跟踪控制[J]. *兵工学报*, 2025, 46(8): 240954.
+8. 刘辉, **张发旺**, 聂士达, 段京良, 等. 基于逆模型预测控制的拟人驾驶控制[J]. *汽车工程*, 2024. (学生一作)
+9. 肖礼明#, **张发旺#**, 李升波, 段京良. 依托多风格强化学习的车辆轨迹跟踪避撞控制[J]. *汽车工程*, 2024. (共同一作, 精选论文)
+10. **F. Zhang**, Y. Yin, Z. Xin, S. E. Li. Fuel-efficient predictive cruise control for commercial vehicles with load variation[C]//2021 IEEE International Conference on Intelligent Transportation Engineering. 2021.
+11. L. Xiao, L. Yao, **F. Zhang**, et al. Multi-style distributional soft actor-critic: Learning a unified policy for diverse control behaviors[J]. *IEEE Transactions on Intelligent Vehicles*, 2024. (SCI一区, IF=14.0)
+12. J. Duan, Y. Ren, **F. Zhang**, S. E. Li, et al. Encoding distributional soft actor-critic for autonomous driving in multi-lane scenarios[J]. *IEEE Computational Intelligence Magazine*, 2024. (SCI一区, IF=9)
+13. Z. Gu, Y. Yin, J. Duan, **F. Zhang**. Integrated eco-driving automation of intelligent vehicles in multi-lane scenario via model-accelerated reinforcement learning[J]. *Transportation Research Part C: Emerging Technologies*, 2023. (SCI一区, IF=8.1)
+14. C. Guo, H. Liu, S. Nie, **F. Zhang**, et al. Terrain-adaptive hierarchical speed planning method for off-road environments[J]. *IEEE Transactions on Vehicular Technology*, 2024, 73(12): 18363-18379. DOI:10.1109/TVT.2024.3450203.
+15. L. Guo, S. Nie, H. Liu, et al. Co-optimization of power allocation and speed trajectory for autonomous HEVs in off-road scenarios considering vehicle dynamics[J]. *IEEE Transactions on Vehicular Technology*, 2024, 73(7): 9878-9894. DOI:10.1109/TVT.2024.3384186.
+16. S. Nie, Y. Xie, C. Guo, H. Liu, **F. Zhang**, et al. Personalized off-road path planning based on internal and external characteristics for obstacle avoidance[J]. *IEEE Transactions on Intelligent Transportation Systems*, 2025, 26(2): 2397-2409. DOI:10.1109/TITS.2024.3508841.
+
+
+
+### Best presentation and paper award
+1. **张发旺**, 段京良, 刘辉, 李升波. 多轴轮式铰接车辆双策略轨迹跟踪控制[C]//中国汽车工程学会越野车技术分会2024年学术年会. 2024. (最佳论文, 1/200)
+2. **张发旺**. Inverse Model Predictive Control: Learning Optimal Cost Function for MPC[C]//2023年江西省机械工程学科学术创新论坛. 南昌, 2023. (报告一等奖)
+3. **F. Zhang**, J. Duan, H. Liu, S. E. Li. Approximate bilevel programming for finite horizon optimal control[C]//IEEE ICCCR 2023. Shanghai, 2023. (最佳报告奖)
+4.  J. Duan, **F. Zhang**, S. E. Li. Autonomous driving based on distributional reinforcement learning in multi-lane scenarios[C]//2022 2nd International Conference on Computer, Control and Robotics (ICCCR 2022). Shanghai, 2022. (共同一作, 最佳报告奖)
+
+### Patents
+
+1. 刘辉, **张发旺**, 谢雨佳, 等. 一种越野工况驾驶状态预测方法、装置、介质及产品[P]. ZL202410909983.4.
+2. 刘辉, **张发旺**, 聂士达, 等. 一种崎岖路面路径规划方法、装置、介质及产品[P]. ZL202410909875.7.
+3. 刘辉, **张发旺**, 段京良, 等. 一种自进化非博弈自动驾驶车辆人机共驾方法及装置[P]. ZL202310768987.0.
+4. 李升波, **张发旺**, 殷玉明, 李克强, 等. 商用车节能型预测巡航控制高效求解及应用方法[P]. ZL202210180226.9.
+5. 段京良, **张发旺**, 马飞, 等. 自动驾驶车辆的权重系数和控制策略自学习方法及装置[P]. ZL202211629437.2.
+
+### Translation
+
+- 刘辉, **张发旺**, 韩立金. *混合动力汽车行星变速分析与设计*[M]. 北京: 北京理工大学出版社, 2024. (译著, 学生一作)
