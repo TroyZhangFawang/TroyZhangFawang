@@ -2,7 +2,7 @@
 
 <p align="center"><strong>智能网联车辆 · 强化学习 · 模型预测控制 · 越野车辆规划与控制</strong></p>
 
-<p align="center"><a href="https://www.researchgate.net/profile/Fawang-Zhang-4">ResearchGate</a> · Tsinghua University</p>
+<p align="center"><a href="https://www.researchgate.net/profile/Fawang-Zhang-4">ResearchGate</a> · Tsinghua University, Beijing Institute of Technology</p>
 
 ## About
 
